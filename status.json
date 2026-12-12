@@ -1,0 +1,16 @@
+{
+  "usd_inr": 92.573938,
+  "usd_aed": 3.6725,
+  "fx_source": "open.er-api.com",
+  "fx_time": "2026-12-12T11:31:38.719901+04:00",
+  "spot_usd_oz": 3731.419922,
+  "spot_source": "gold-api.com",
+  "gold_aed": {
+    "24K": 449.75,
+    "22K": 416.25
+  },
+  "gold_source": "https://gulfnews.com/gold-forex",
+  "gold_estimated": false,
+  "gold_time": "2026-12-12T11:31:38.719901+04:00",
+  "built": "2026-12-12T11:31:39.822508+04:00"
+}
